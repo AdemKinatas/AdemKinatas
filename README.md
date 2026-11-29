@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:6DB33F&height=230&section=header&text=Adem%20K%C4%B1nata%C5%9F&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Backend%20Developer%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Event-Driven%20Systems&descAlignY=57&descSize=17&descAlign=50" width="100%" />
 
 <a href="https://github.com/AdemKinatas">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=6DB33F&center=true&vCenter=true&width=760&lines=Senior+Backend+Developer+%40+Path;Java+21+%C2%B7+Spring+Boot+%C2%B7+Microservices;DDD+%C2%B7+CQRS+%C2%B7+Event-Driven+Architecture;By+day%3A+high-traffic+distributed+systems;By+night%3A+6+games+live+on+the+App+Store" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=6DB33F&center=true&vCenter=true&width=760&lines=Senior+Backend+Developer+%40+n11;Java+21+%C2%B7+Spring+Boot+%C2%B7+Microservices;DDD+%C2%B7+CQRS+%C2%B7+Event-Driven+Architecture;By+day%3A+high-traffic+distributed+systems;By+night%3A+6+games+live+on+the+App+Store" alt="Typing SVG" />
 </a>
 
 <br />
@@ -11,7 +11,7 @@
 <img src="https://komarev.com/ghpvc/?username=AdemKinatas&label=Profile%20Views&color=1F6FEB&style=flat-square" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/AdemKinatas?label=Followers&style=flat-square&color=1F6FEB" alt="Followers" />
 <img src="https://img.shields.io/badge/Based%20in-Istanbul%2C%20T%C3%BCrkiye-1F6FEB?style=flat-square" alt="Location" />
-<img src="https://img.shields.io/badge/Day%20job-Backend%20%40%20Path-6DB33F?style=flat-square" alt="Day job" />
+<img src="https://img.shields.io/badge/Day%20job-Backend%20%40%20n11-6DB33F?style=flat-square" alt="Day job" />
 <img src="https://img.shields.io/badge/Side%20quest-6%20App%20Store%20games-000000?style=flat-square&logo=apple&logoColor=white" alt="Side quest" />
 
 </div>
@@ -24,7 +24,7 @@
 @Service
 public class AdemKinatas implements SeniorBackendDeveloper {
 
-    private final String company  = "Path";
+    private final String company  = "n11";
     private final String location = "Istanbul, Türkiye";
     private final int    yearsInProduction = 6;          // and counting
 
@@ -130,7 +130,7 @@ Before software I spent five and a half years in the **Turkish Armed Forces** af
 
 <table>
 <tr>
-<td width="190" valign="top"><code>offset 5</code> 🟢<br /><b>Path</b><br /><sub><i>Senior Backend Developer</i></sub><br /><sub>Jun 2026 – Present</sub></td>
+<td width="190" valign="top"><code>offset 5</code> 🟢<br /><b>n11</b><br /><sub><i>Senior Backend Developer</i></sub><br /><sub>Jun 2026 – Present</sub></td>
 <td valign="top">
 Building and maintaining microservices-based backend services with <b>Java and Spring Boot</b>. Working on service integrations and data flows with Spring Data JPA / Hibernate, REST APIs, Kafka / RabbitMQ and Redis. Raising the bar on testability, security, performance and observability with JUnit / Mockito, Spring Security, OpenTelemetry and containers.
 </td>
@@ -307,7 +307,7 @@ Five seconds to pick rock, paper or scissors, then the winner's cartoon hands ou
 
 Java ve Spring Boot odaklı, <b>6+ yıllık</b> backend geliştirme deneyimine sahip <b>Senior Backend Developer</b>'ım. Yüksek trafikli e-ticaret ve pazaryeri sistemlerinde mikroservis, DDD, CQRS ve event-driven architecture yaklaşımlarıyla ölçeklenebilir backend çözümleri geliştiriyorum. Güvenilirlik, performans, güvenlik, test edilebilirlik ve observability önceliklerim.
 
-Şu an <b>Path</b>'te çalışıyorum; öncesinde <b>Pazarama</b>, <b>Fibabanka</b>, <b>TAG Bilişim</b> ve <b>Straggle Agency</b>'de görev aldım. Yazılımdan önce Türk Silahlı Kuvvetleri'nde çeşitli komuta kademelerinde bulundum. Mesai dışında App Store'da yayında olan <b>6 oyun</b> geliştirdim.
+Şu an <b>n11</b>'de çalışıyorum; öncesinde <b>Pazarama</b>, <b>Fibabanka</b>, <b>TAG Bilişim</b> ve <b>Straggle Agency</b>'de görev aldım. Yazılımdan önce Türk Silahlı Kuvvetleri'nde çeşitli komuta kademelerinde bulundum. Mesai dışında App Store'da yayında olan <b>6 oyun</b> geliştirdim.
 
 </details>
 
