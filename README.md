@@ -29,7 +29,7 @@ public class AdemKinatas implements SeniorBackendDeveloper {
     private final int    yearsInProduction = 6;          // and counting
 
     public List<String> coreStack() {
-        return List.of("Java 17/21", "Spring Boot", "C#", ".NET", "Kafka", "RabbitMQ", "Redis");
+        return List.of("Java 17/21/25", "Spring Boot", "C#", ".NET 8/9/10", "Kafka", "RabbitMQ", "Redis");
     }
 
     public List<String> architecture() {
@@ -64,7 +64,7 @@ Before software I spent five and a half years in the **Turkish Armed Forces** af
 <td valign="top" width="50%">
 
 #### Core Java & Spring
-![Java](https://img.shields.io/badge/Java%2017%20%2F%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java%2017%20%2F%2021%20%2F%2025-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Framework](https://img.shields.io/badge/Spring%20Framework-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white)
@@ -73,9 +73,8 @@ Before software I spent five and a half years in the **Turkish Armed Forces** af
 
 #### C# & .NET
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%206%20%2F%208%20%2F%209%20%2F%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET 6](https://img.shields.io/badge/.NET%206-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 #### Architecture & APIs
 ![Microservices](https://img.shields.io/badge/Microservices-1F6FEB?style=flat-square)
@@ -261,14 +260,6 @@ Five seconds to pick rock, paper or scissors, then the winner's cartoon hands ou
 
 <img height="170em" src="https://github-readme-stats.vercel.app/api?username=AdemKinatas&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=6DB33F&icon_color=1F6FEB&text_color=C9D1D9" />
 <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdemKinatas&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6DB33F&text_color=C9D1D9" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com/?user=AdemKinatas&theme=tokyonight&hide_border=true&background=0D1117&stroke=1F6FEB&ring=6DB33F&fire=6DB33F&currStreakLabel=6DB33F" alt="GitHub Streak" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdemKinatas&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6DB33F&line=1F6FEB&point=ffffff&area=true" alt="Contribution Graph" width="95%" />
 
 </div>
 
