@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:6DB33F&height=230&section=header&text=Adem%20K%C4%B1nata%C5%9F&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Backend%20Developer%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Event-Driven%20Systems&descAlignY=57&descSize=17&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:6DB33F&height=230&section=header&text=Adem%20K%C4%B1nata%C5%9F&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Backend%20Developer%20%C2%B7%20Java%20%C2%B7%20.NET%20%C2%B7%20Event-Driven%20Systems&descAlignY=57&descSize=17&descAlign=50" width="100%" />
 
 <a href="https://github.com/AdemKinatas">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=6DB33F&center=true&vCenter=true&width=760&lines=Senior+Backend+Developer+%40+n11;Java+21+%C2%B7+Spring+Boot+%C2%B7+Microservices;DDD+%C2%B7+CQRS+%C2%B7+Event-Driven+Architecture;By+day%3A+high-traffic+distributed+systems;By+night%3A+6+games+live+on+the+App+Store" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=6DB33F&center=true&vCenter=true&width=760&lines=Senior+Backend+Developer+%40+n11;Java+%2B+Spring+Boot+%C2%B7+C%23+%2B+.NET;DDD+%C2%B7+CQRS+%C2%B7+Event-Driven+Architecture;By+day%3A+high-traffic+distributed+systems;By+night%3A+6+games+live+on+the+App+Store" alt="Typing SVG" />
 </a>
 
 <br />
@@ -29,7 +29,7 @@ public class AdemKinatas implements SeniorBackendDeveloper {
     private final int    yearsInProduction = 6;          // and counting
 
     public List<String> coreStack() {
-        return List.of("Java 17/21", "Spring Boot", "Kafka", "RabbitMQ", "Redis", "PostgreSQL");
+        return List.of("Java 17/21", "Spring Boot", "C#", ".NET", "Kafka", "RabbitMQ", "Redis");
     }
 
     public List<String> architecture() {
@@ -51,7 +51,7 @@ public class AdemKinatas implements SeniorBackendDeveloper {
 }
 ~~~
 
-I'm a **Senior Backend Developer** with **6+ years** of backend experience, focused on **Java and Spring Boot**. I build scalable services for **high-traffic e-commerce and marketplace systems** with microservices, DDD, CQRS and event-driven architecture.
+I'm a **Senior Backend Developer** with **6+ years** of backend experience, working across **Java / Spring Boot** and **C# / .NET**. I build scalable services for **high-traffic e-commerce and marketplace systems** with microservices, DDD, CQRS and event-driven architecture.
 
 Before software I spent five and a half years in the **Turkish Armed Forces** after graduating in **Systems Engineering**, which is where I learned to stay calm when production is on fire. After hours I run a one-person game studio on the **App Store**.
 
@@ -70,6 +70,12 @@ Before software I spent five and a half years in the **Turkish Armed Forces** af
 ![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+
+#### C# & .NET
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET 6](https://img.shields.io/badge/.NET%206-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 #### Architecture & APIs
 ![Microservices](https://img.shields.io/badge/Microservices-1F6FEB?style=flat-square)
@@ -110,10 +116,7 @@ Before software I spent five and a half years in the **Turkish Armed Forces** af
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
 ![OpenAPI / Swagger](https://img.shields.io/badge/OpenAPI%20%2F%20Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
-#### Also in the toolbox
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+#### Frontend & Mobile
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -278,7 +281,7 @@ Five seconds to pick rock, paper or scissors, then the winner's cartoon hands ou
 <td width="50%" valign="top">
 
 #### Engineering
-- Scalable microservices with Java and Spring Boot
+- Scalable microservices with Java / Spring Boot and .NET
 - DDD, CQRS and Clean Architecture in production
 - Event-driven communication with Kafka and RabbitMQ
 - Payment, shipping and service integrations
@@ -305,7 +308,7 @@ Five seconds to pick rock, paper or scissors, then the winner's cartoon hands ou
 
 <br />
 
-Java ve Spring Boot odaklı, <b>6+ yıllık</b> backend geliştirme deneyimine sahip <b>Senior Backend Developer</b>'ım. Yüksek trafikli e-ticaret ve pazaryeri sistemlerinde mikroservis, DDD, CQRS ve event-driven architecture yaklaşımlarıyla ölçeklenebilir backend çözümleri geliştiriyorum. Güvenilirlik, performans, güvenlik, test edilebilirlik ve observability önceliklerim.
+Java / Spring Boot ve .NET odaklı, <b>6+ yıllık</b> backend geliştirme deneyimine sahip <b>Senior Backend Developer</b>'ım. Yüksek trafikli e-ticaret ve pazaryeri sistemlerinde mikroservis, DDD, CQRS ve event-driven architecture yaklaşımlarıyla ölçeklenebilir backend çözümleri geliştiriyorum. Güvenilirlik, performans, güvenlik, test edilebilirlik ve observability önceliklerim.
 
 Şu an <b>n11</b>'de çalışıyorum; öncesinde <b>Pazarama</b>, <b>Fibabanka</b>, <b>TAG Bilişim</b> ve <b>Straggle Agency</b>'de görev aldım. Yazılımdan önce Türk Silahlı Kuvvetleri'nde çeşitli komuta kademelerinde bulundum. Mesai dışında App Store'da yayında olan <b>6 oyun</b> geliştirdim.
 
@@ -339,7 +342,7 @@ Java ve Spring Boot odaklı, <b>6+ yıllık</b> backend geliştirme deneyimine s
 
 <div align="center">
 
-<sub>Open to conversations about distributed systems, Java / Spring Boot backends and event-driven architecture. Also always up for a round of Bzzt!</sub>
+<sub>Open to conversations about distributed systems, Java and .NET backends and event-driven architecture. Also always up for a round of Bzzt!</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:1F6FEB,100:0D1117&height=120&section=footer" width="100%" />
 
