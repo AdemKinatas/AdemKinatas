@@ -26,7 +26,7 @@ public class AdemKinatas implements SeniorBackendDeveloper {
 
     private final String company  = "n11";
     private final String location = "Istanbul, Türkiye";
-    private final int    yearsInProduction = 6;          // and counting
+    private final int    yearsInProduction = 7;          // and counting
 
     public List<String> coreStack() {
         return List.of("Java 17/21/25", "Spring Boot", "C#", ".NET 8/9/10", "Kafka", "RabbitMQ", "Redis");
@@ -51,7 +51,7 @@ public class AdemKinatas implements SeniorBackendDeveloper {
 }
 ~~~
 
-I'm a **Senior Backend Developer** with **6+ years** of backend experience, working across **Java / Spring Boot** and **C# / .NET**. I build scalable services for **high-traffic e-commerce and marketplace systems** with microservices, DDD, CQRS and event-driven architecture.
+I'm a **Senior Backend Developer** with **7+ years** of backend experience, working across **Java / Spring Boot** and **C# / .NET**. I build scalable services for **high-traffic e-commerce and marketplace systems** with microservices, DDD, CQRS and event-driven architecture.
 
 Before software I spent five and a half years in the **Turkish Armed Forces** after graduating in **Systems Engineering**, which is where I learned to stay calm when production is on fire. After hours I run a one-person game studio on the **App Store**.
 
@@ -302,7 +302,7 @@ Five seconds to pick rock, paper or scissors, then the winner's cartoon hands ou
 
 <br />
 
-Java / Spring Boot ve .NET odaklı, <b>6+ yıllık</b> backend geliştirme deneyimine sahip <b>Senior Backend Developer</b>'ım. Yüksek trafikli e-ticaret ve pazaryeri sistemlerinde mikroservis, DDD, CQRS ve event-driven architecture yaklaşımlarıyla ölçeklenebilir backend çözümleri geliştiriyorum. Güvenilirlik, performans, güvenlik, test edilebilirlik ve observability önceliklerim.
+Java / Spring Boot ve .NET odaklı, <b>7+ yıllık</b> backend geliştirme deneyimine sahip <b>Senior Backend Developer</b>'ım. Yüksek trafikli e-ticaret ve pazaryeri sistemlerinde mikroservis, DDD, CQRS ve event-driven architecture yaklaşımlarıyla ölçeklenebilir backend çözümleri geliştiriyorum. Güvenilirlik, performans, güvenlik, test edilebilirlik ve observability önceliklerim.
 
 Şu an <b>n11</b>'de çalışıyorum; öncesinde <b>Pazarama</b>, <b>Fibabanka</b>, <b>TAG Bilişim</b> ve <b>Straggle Agency</b>'de görev aldım. Yazılımdan önce Türk Silahlı Kuvvetleri'nde çeşitli komuta kademelerinde bulundum. Mesai dışında App Store'da yayında olan <b>6 oyun</b> geliştirdim.
 
