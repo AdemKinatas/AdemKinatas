@@ -135,9 +135,15 @@ Before software I spent five and a half years in the **Turkish Armed Forces** af
 
 <table>
 <tr>
-<td width="190" valign="top"><code>offset 5</code> 🟢<br /><b>n11</b><br /><sub><i>Senior Backend Developer</i></sub><br /><sub>Jun 2026 – Present</sub></td>
+<td width="190" valign="top"><code>offset 6</code> 🟢<br /><b>n11</b><br /><sub><i>Senior Backend Developer</i></sub><br /><sub>Oct 2026 – Present</sub></td>
 <td valign="top">
-Building and maintaining microservices-based backend services with <b>Java and Spring Boot</b>. Working on service integrations and data flows with Spring Data JPA / Hibernate, REST APIs, Kafka / RabbitMQ and Redis. Raising the bar on testability, security, performance and observability with JUnit / Mockito, Spring Security, OpenTelemetry and containers.
+Developing and maintaining backend services for the <b>n11</b> e-commerce marketplace platform.
+</td>
+</tr>
+<tr>
+<td width="190" valign="top"><code>offset 5</code><br /><b>Path</b><br /><sub><i>Senior Backend Developer</i></sub><br /><sub>Jun 2026 – Oct 2026</sub></td>
+<td valign="top">
+Built and maintained microservices-based backend services with <b>Java and Spring Boot</b>. Worked on service integrations and data flows with Spring Data JPA / Hibernate, REST APIs, Kafka / RabbitMQ and Redis. Raised the bar on testability, security, performance and observability with JUnit / Mockito, Spring Security, OpenTelemetry and containers.
 </td>
 </tr>
 <tr>
@@ -304,7 +310,7 @@ Five seconds to pick rock, paper or scissors, then the winner's cartoon hands ou
 
 Java / Spring Boot ve .NET odaklı, <b>7+ yıllık</b> backend geliştirme deneyimine sahip <b>Senior Backend Developer</b>'ım. Yüksek trafikli e-ticaret ve pazaryeri sistemlerinde mikroservis, DDD, CQRS ve event-driven architecture yaklaşımlarıyla ölçeklenebilir backend çözümleri geliştiriyorum. Güvenilirlik, performans, güvenlik, test edilebilirlik ve observability önceliklerim.
 
-Şu an <b>n11</b>'de çalışıyorum; öncesinde <b>Pazarama</b>, <b>Fibabanka</b>, <b>TAG Bilişim</b> ve <b>Straggle Agency</b>'de görev aldım. Yazılımdan önce Türk Silahlı Kuvvetleri'nde çeşitli komuta kademelerinde bulundum. Mesai dışında App Store'da yayında olan <b>6 oyun</b> geliştirdim.
+Şu an <b>n11</b>'de çalışıyorum; öncesinde <b>Path</b>, <b>Pazarama</b>, <b>Fibabanka</b>, <b>TAG Bilişim</b> ve <b>Straggle Agency</b>'de görev aldım. Yazılımdan önce Türk Silahlı Kuvvetleri'nde çeşitli komuta kademelerinde bulundum. Mesai dışında App Store'da yayında olan <b>6 oyun</b> geliştirdim.
 
 </details>
 
